@@ -9,8 +9,6 @@ library(GillespieSSA2) #for stochastic simulations
 library(dplyr) #for manipulating dataframes
 library(parallel) #for parallelisation
 
-setwd('/Users/shikharabhat/Desktop/work/PhD/projects/AmNat_aging_note/code/')
-
 #change parameters as appropriate here 
 model_params <- c(
   
