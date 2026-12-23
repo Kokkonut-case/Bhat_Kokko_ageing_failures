@@ -2,7 +2,6 @@
 
 ## citable DOI for this repo
 
-[![DOI](https://zenodo.org/badge/github/1229772782.svg)](https://doi.org/10.5281/zenodo.25565530)
 
 
 ## Paper associated with this repo
