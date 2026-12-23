@@ -2,7 +2,7 @@
 
 ## Citable DOI
 
-A citable version of this repo is available on Zenodo at [![DOI](https://zenodo.org/badge/github/1229772782.svg)](https://doi.org/10.5281/zenodo.25565530)
+A citable version of this repo is available on Zenodo at [![DOI](https://zenodo.org/badge/github/1229772782.svg)](https://doi.org/10.5281/zenodo.25571426)
 
 ## Paper associated with this repo
 Bhat and Kokko (2027), "Stochastic failure accumulation as a foundation for exponential mortality and selective disappearance", Accepted in The American Naturalist.
