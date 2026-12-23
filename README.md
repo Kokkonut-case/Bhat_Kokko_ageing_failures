@@ -1,6 +1,11 @@
 # Code for Bhat and Kokko, "Stochastic failure accumulation as a foundation for exponential mortality and selective disappearance"
 
-## Paper associated with this archive
+## citable DOI for this repo
+
+[![DOI](https://zenodo.org/badge/github/1229772782.svg)](https://doi.org/10.5281/zenodo.25565530)
+
+
+## Paper associated with this repo
 Bhat and Kokko (2027), "Stochastic failure accumulation as a foundation for exponential mortality and selective disappearance", Accepted in The American Naturalist.
 A preprint is available on bioRxiv at [![DOI](https://img.shields.io/badge/DOI-10.64898%2F2026.05.25.727614-blue)](10.64898/2026.05.25.727614).
 
