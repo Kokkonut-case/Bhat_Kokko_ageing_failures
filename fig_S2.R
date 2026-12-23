@@ -15,7 +15,9 @@ library(parallel) #for parallelisation
 library(ggplot2) #for plotting
 library(gridExtra) #for collating multiple ggplots in a grid
 library(rlist) #for the list.append function, which lets you append items to a list without referring to the indices of the list
+library(this.path) #set the working directory
 
+setwd(this.path::here())
 #########################
 #define parameters
 

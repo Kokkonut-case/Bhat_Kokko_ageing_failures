@@ -97,6 +97,6 @@ This file is the output of our exact stochastic simulation of failure accumulati
 | `rlist` | 0.4.6.2 |
 | `scales` | 1.4.0 |
 | `svglite` | 2.2.2 |
-
+| `this.path` | 2.9.0 |
 ---
 *README generated with [READMEBuilder](https://github.com/EIvimeyCook/READMEBuilder) on 23 December 2026.*

@@ -8,6 +8,9 @@
 library(GillespieSSA2) #for stochastic simulations
 library(dplyr) #for manipulating dataframes
 library(parallel) #for parallelisation
+library(this.path) #set the working directory
+
+setwd(this.path::here())
 
 #change parameters as appropriate here 
 model_params <- c(

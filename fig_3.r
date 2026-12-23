@@ -9,6 +9,9 @@
 
 library(dplyr) #for data wrangling
 library(purrr) #for data wrangling
+library(this.path) #set the working directory
+
+setwd(this.path::here())
 
 set.seed(314) #for reproducibility
 

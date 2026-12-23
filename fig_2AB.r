@@ -11,7 +11,9 @@
 ###########################
 library(ggplot2) #for plotting
 library(svglite) #for saving figures as vectorized SVGs (resolution free)
+library(this.path) #set the working directory
 
+setwd(this.path::here())
 
 ##########################
 #Define the curves we want to plot

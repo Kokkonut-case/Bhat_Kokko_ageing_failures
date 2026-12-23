@@ -12,6 +12,9 @@
 library(dplyr) #for data wrangling
 library(parallel) #for parallelisation
 library(ggplot2) #for plotting
+library(this.path) #set the working directory
+
+setwd(this.path::here())
 
 set.seed(314) #for reproducibility
 

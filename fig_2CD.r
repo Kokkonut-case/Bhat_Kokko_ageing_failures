@@ -9,7 +9,9 @@
 # Date: Mon Oct 06 20:33:41 2025
 ###########################
 library(ggplot2) #for plotting
+library(this.path) #set the working directory
 
+setwd(this.path::here())
 
 ##########################
 #Define the curves we want to plot
